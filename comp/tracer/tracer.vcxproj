@@ -74,11 +74,11 @@
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>false</SDLCheck>
-      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions);WITH_OTLP_HTTP=ON</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
-      <AdditionalIncludeDirectories>../../intf;../../opentelemetry-cpp/sdk/include;../../opentelemetry-cpp/api/include;../../opentelemetry-cpp/exporters/ostream/include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>../../intf;../../opentelemetry-cpp/sdk/include;../../opentelemetry-cpp/api/include;../../opentelemetry-cpp/exporters/ostream/include;../../opentelemetry-cpp/exporters/otlp/include;../../opentelemetry-cpp/ext/include</AdditionalIncludeDirectories>
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
       <SupportJustMyCode>false</SupportJustMyCode>
       <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
@@ -95,11 +95,11 @@
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>false</SDLCheck>
-      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions);WITH_OTLP_HTTP=ON</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
-      <AdditionalIncludeDirectories>../../intf;../../opentelemetry-cpp/sdk/include;../../opentelemetry-cpp/api/include;../../opentelemetry-cpp/exporters/ostream/include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>../../intf;../../opentelemetry-cpp/sdk/include;../../opentelemetry-cpp/api/include;../../opentelemetry-cpp/exporters/ostream/include;../../opentelemetry-cpp/exporters/otlp/include;../../opentelemetry-cpp/ext/include</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>
@@ -111,11 +111,11 @@
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>false</SDLCheck>
-      <PreprocessorDefinitions>_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_DEBUG;_LIB;%(PreprocessorDefinitions);WITH_OTLP_HTTP=ON</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
-      <AdditionalIncludeDirectories>../../intf;../../opentelemetry-cpp/sdk/include;../../opentelemetry-cpp/api/include;../../opentelemetry-cpp/exporters/ostream/include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>../../intf;../../opentelemetry-cpp/sdk/include;../../opentelemetry-cpp/api/include;../../opentelemetry-cpp/exporters/ostream/include;../../opentelemetry-cpp/exporters/otlp/include;../../opentelemetry-cpp/ext/include</AdditionalIncludeDirectories>
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
       <SupportJustMyCode>false</SupportJustMyCode>
       <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
@@ -132,11 +132,11 @@
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>false</SDLCheck>
-      <PreprocessorDefinitions>NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>NDEBUG;_LIB;%(PreprocessorDefinitions);WITH_OTLP_HTTP=ON</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
-      <AdditionalIncludeDirectories>../../intf;../../opentelemetry-cpp/sdk/include;../../opentelemetry-cpp/api/include;../../opentelemetry-cpp/exporters/ostream/include</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>../../intf;../../opentelemetry-cpp/sdk/include;../../opentelemetry-cpp/api/include;../../opentelemetry-cpp/exporters/ostream/include;../../opentelemetry-cpp/exporters/otlp/include;../../opentelemetry-cpp/ext/include</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>

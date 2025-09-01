@@ -1,6 +1,7 @@
 #include "logger/logger.h"
 
 #include <memory>
+#include "opentelemetry/exporters/otlp/otlp_http_log_record_exporter.h"
 #include "opentelemetry/exporters/ostream/log_record_exporter.h"
 #include "opentelemetry/logs/provider.h"
 #include "opentelemetry/sdk/logs/exporter.h"
@@ -16,6 +17,9 @@ class logger_instance_t
 public:
 	logger_instance_t()
 	{ 
+        opentelemetry::exporter::otlp::OtlpHttpLogRecordExporterOptions options;
+        options.url = "http://localhost:4318"; // Replace with your otel collector endpoint
+
         // Create ostream log exporter instance
         auto exporter =
             std::unique_ptr<opentelemetry::sdk::logs::LogRecordExporter>(new opentelemetry::exporter::logs::OStreamLogRecordExporter);

@@ -18,7 +18,7 @@ cd devcollab_telemetry_and_observability
 In mingw64 git:
 ```bash
 cd build
-cmake ../opentelemetry-cpp -G "Visual Studio 17 2022" -A x64
+cmake -DWITH_OTLP_HTTP=ON ../opentelemetry-cpp -G "Visual Studio 17 2022" -A x64
 ```
 
 Open solution "devcollab_telemetry_and_observability.sln"
